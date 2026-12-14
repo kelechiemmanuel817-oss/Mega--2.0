@@ -1,1 +1,58 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEGA 2.0 - Creator Studio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f1f5fb;color:#172b4d}
+header{background:#0866ff;color:white;padding:22px;text-align:center}
+header h1{margin:0;font-size:30px}
+main{max-width:650px;margin:20px auto;padding:15px}
+.card{background:white;padding:20px;margin-bottom:16px;border-radius:14px;box-shadow:0 2px 10px #0001}
+h2{color:#0866ff;margin-top:0}
+button{background:#0866ff;color:white;border:0;padding:12px 18px;border-radius:8px;font-size:15px}
+input{width:100%;padding:12px;margin:8px 0;border:1px solid #ccd5e2;border-radius:8px}
+small{color:#667}
+</style>
+</head>
+<body>
+<header>
+<h1>MEGA 2.0</h1>
+<p>Creator Studio</p>
+</header>
+<main>
+<div class="card">
+<h2>Welcome, Creator!</h2>
+<p>Manage your content and grow your audience on MEGA.</p>
+</div>
+<div class="card">
+<h2>Video Creator</h2>
+<p>Share videos with your followers.</p>
+<input type="file" accept="video/*">
+<button onclick="alert('Video upload feature requires server setup.')">Upload Video</button>
+</div>
+<div class="card">
+<h2>Creator Subscriptions</h2>
+<p>Build a community with exclusive content.</p>
+<button onclick="alert('Subscription payments will be connected later.')">Manage Subscriptions</button>
+</div>
+<div class="card">
+<h2>Gifts and Earnings</h2>
+<p>Track gifts and creator earnings.</p>
+<p><strong>₦0.00</strong> — Demo balance</p>
+</div>
+<div class="card">
+<h2>Withdrawals</h2>
+<input type="text" placeholder="Bank account name">
+<input type="text" placeholder="Account number">
+<input type="text" placeholder="Bank name">
+<button onclick="alert('Withdrawal service is not connected yet.')">Request Withdrawal</button>
+</div>
+<small>MEGA 2.0 Creator Studio — Demo interface. Real uploads, payments and withdrawals require secure backend services.</small>
+</main>
+</body>
+</html>
+
