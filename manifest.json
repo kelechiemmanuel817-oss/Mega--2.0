@@ -1,1 +1,12 @@
-mega
+
+{
+  "name": "MEGA 2.0",
+  "short_name": "MEGA",
+  "description": "Connect with the world using MEGA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1877f2",
+  "orientation": "portrait",
+  "icons": []
+}
