@@ -1,1 +1,56 @@
-ok
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEGA 2.0</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f0f2f5;font-family:Arial;color:#172554}
+header{background:#0866ff;color:white;padding:16px;font-size:27px;font-weight:bold}
+nav{display:flex;justify-content:space-around;background:white;padding:13px;position:sticky;top:0}
+nav a{color:#0866ff;text-decoration:none;font-weight:bold}
+main{max-width:600px;margin:15px auto;padding:10px}
+.card{background:white;padding:17px;border-radius:12px;margin-bottom:14px;box-shadow:0 2px 5px #ddd}
+input,textarea,button{width:100%;padding:12px;margin:7px 0;border:1px solid #ddd;border-radius:8px}
+button{background:#0866ff;color:white;font-weight:bold;border:0}
+.post{border-top:1px solid #eee;padding-top:12px;margin-top:12px}
+</style>
+</head>
+<body>
+<header>MEGA 2.0</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#create">Create</a>
+<a href="creator.html">Creator</a>
+</nav>
+<main>
+<section class="card" id="home">
+<h2>Welcome to MEGA!</h2>
+<p>Connect. Share. Grow.</p>
+</section>
+<section class="card" id="create">
+<h3>Create a post</h3>
+<textarea id="postText" placeholder="What's on your mind?"></textarea>
+<button onclick="addPost()">Publish Post</button>
+</section>
+<section class="card">
+<h3>MEGA Feed</h3>
+<div id="feed">Your posts will appear here.</div>
+</section>
+</main>
+<script>
+function addPost(){
+const input=document.getElementById("postText");
+const text=input.value.trim();
+if(!text)return alert("Write something first!");
+const post=document.createElement("div");
+post.className="post";
+post.textContent=text;
+document.getElementById("feed").prepend(post);
+input.value="";
+}
+</script>
+</body>
+</html>
